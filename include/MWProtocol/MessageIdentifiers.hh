@@ -8,5 +8,6 @@ enum MessageID : std::uint8_t
     ID_MESSAGE_ECHO,
     ID_RPC_CALL,
     ID_POSITION_SYNC,
+    ID_STATUS_CONTROL,
 };
 }
